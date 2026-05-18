@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Real Estate Expo Dashboard",
-  description: "A professional single-page dashboard for presenting a real estate project with Speckle 3D visualization.",
+  title: "FA22-15 FYDP",
+  description: "Integration of 4D and 5D BIM for Construction Visualization Through Virtual Reality.",
 };
 
 export default function RootLayout({
